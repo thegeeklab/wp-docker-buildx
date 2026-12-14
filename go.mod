@@ -1,6 +1,6 @@
 module github.com/thegeeklab/wp-docker-buildx
 
-go 1.27.4
+go 1.27.5
 
 require (
 	github.com/cenkalti/backoff/v7 v7.0.3
