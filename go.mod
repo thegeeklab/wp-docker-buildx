@@ -4,7 +4,7 @@ go 1.27.5
 
 require (
 	github.com/cenkalti/backoff/v7 v7.1.5
-	github.com/rs/zerolog v1.35.1
+	github.com/rs/zerolog v1.36.0
 	github.com/stretchr/testify v1.12.1
 	github.com/thegeeklab/wp-plugin-go/v8 v8.0.7
 	github.com/urfave/cli/v3 v3.17.1
@@ -18,7 +18,7 @@ require (
 	github.com/google/uuid v1.6.0 // indirect
 	github.com/huandu/xstrings v1.5.0 // indirect
 	github.com/joho/godotenv v1.5.1 // indirect
-	github.com/mattn/go-colorable v0.1.14 // indirect
+	github.com/mattn/go-colorable v0.1.16 // indirect
 	github.com/mattn/go-isatty v0.0.20 // indirect
 	github.com/mitchellh/copystructure v1.2.0 // indirect
 	github.com/mitchellh/reflectwalk v1.0.2 // indirect
